@@ -1,0 +1,118 @@
+{
+  "How do neural networks learn?": [
+    {
+      "rank": 1,
+      "score": 0.2747,
+      "title": "Introduction to Neural Networks",
+      "category": "Deep Learning"
+    },
+    {
+      "rank": 2,
+      "score": 0.144,
+      "title": "Reinforcement Learning",
+      "category": "Deep Learning"
+    },
+    {
+      "rank": 3,
+      "score": 0.1181,
+      "title": "Convolutional Neural Networks",
+      "category": "Deep Learning"
+    }
+  ],
+  "RAG and vector databases for LLMs": [
+    {
+      "rank": 1,
+      "score": 0.3048,
+      "title": "Vector Databases",
+      "category": "Infrastructure"
+    },
+    {
+      "rank": 2,
+      "score": 0.1533,
+      "title": "Retrieval Augmented Generation",
+      "category": "NLP"
+    },
+    {
+      "rank": 3,
+      "score": 0.1059,
+      "title": "SQL and Data Warehousing",
+      "category": "Data Engineering"
+    }
+  ],
+  "time series forecasting LSTM": [
+    {
+      "rank": 1,
+      "score": 0.3003,
+      "title": "Time Series Analysis",
+      "category": "Classical ML"
+    },
+    {
+      "rank": 2,
+      "score": 0.1985,
+      "title": "Recurrent Neural Networks and LSTMs",
+      "category": "Deep Learning"
+    },
+    {
+      "rank": 3,
+      "score": 0.1143,
+      "title": "Feature Engineering Techniques",
+      "category": "ML Theory"
+    }
+  ],
+  "jobs salary AI engineer Germany": [
+    {
+      "rank": 1,
+      "score": 0.1816,
+      "title": "German AI Job Market 2026",
+      "category": "Career"
+    }
+  ],
+  "deploy ML Docker Kubernetes": [
+    {
+      "rank": 1,
+      "score": 0.2596,
+      "title": "Kubernetes for ML Workloads",
+      "category": "MLOps"
+    }
+  ],
+  "fine-tuning transformers Hugging Face": [
+    {
+      "rank": 1,
+      "score": 0.3253,
+      "title": "Transfer Learning",
+      "category": "Deep Learning"
+    },
+    {
+      "rank": 2,
+      "score": 0.1094,
+      "title": "Large Language Models",
+      "category": "NLP"
+    },
+    {
+      "rank": 3,
+      "score": 0.0442,
+      "title": "Natural Language Processing Overview",
+      "category": "NLP"
+    }
+  ],
+  "SQL data warehouse analytics": [
+    {
+      "rank": 1,
+      "score": 0.2643,
+      "title": "SQL and Data Warehousing",
+      "category": "Data Engineering"
+    },
+    {
+      "rank": 2,
+      "score": 0.0723,
+      "title": "German AI Job Market 2026",
+      "category": "Career"
+    },
+    {
+      "rank": 3,
+      "score": 0.0349,
+      "title": "Data Preprocessing with Pandas",
+      "category": "Tools"
+    }
+  ]
+}
